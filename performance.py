@@ -1,5 +1,5 @@
-
 import time
+import os
 import matplotlib.pyplot as plt
 
 
@@ -12,6 +12,8 @@ def measure_time(function, *args):
 
 
 def save_runtime_chart(runtimes):
+    os.makedirs("screenshots", exist_ok=True)
+
     names = list(runtimes.keys())
     values = list(runtimes.values())
 
